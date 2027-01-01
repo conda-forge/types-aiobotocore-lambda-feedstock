@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.10.0"
+  version: "3.11.0"
 
 package:
   name: types-aiobotocore-lambda
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-aiobotocore-lambda/types_aiobotocore_lambda-${{ version }}.tar.gz
-  sha256: 1b9411e3eadd788aa672dc72d65b4be79d135aba7813a226e6bd327c6353767f
+  sha256: 2b2c467a3f769c1805c65f8bfb8f68a02e35c662b8938b7457b2721287bae37e
 
 build:
   number: 0
